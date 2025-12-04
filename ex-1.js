@@ -1,5 +1,7 @@
 let accountBalance = 400;
 let depositAmountFromUser = "10";
+// Explicit Type Conversion 
+depositAmountFromUser = Number(depositAmountFromUser);
 
 accountBalance = accountBalance + depositAmountFromUser;
 
